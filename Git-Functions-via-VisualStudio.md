@@ -1,5 +1,6 @@
 # **Github actions**
 
+[How to do anything with Github](https://docs.microsoft.com/en-us/azure/devops/repos/git/pulling?view=azure-devops&tabs=visual-studio)
 ## To download changes: 
 Team Explorer --> Sync --> Fetch --> Pull
 
